@@ -3,7 +3,7 @@
 
 ## 💫 About Me:
 I’m a student passionate about coding, technology, and building creative projects. I enjoy learning new concepts, experimenting with ideas, and turning them into something useful.
-- 🔭 Currently working on: **[CrickStatz](https://github.com/aakash120608r/CrickStatz-Tournament-Management-System)**
+- 🔭 Currently working on: 
 - 🌱 Learning: Python
 - 🧠 Always curious about: Optimizing developer workflows, writing code that lasts, and exploring tools that make development faster, smarter, and more fun
 - ⚡ Fun fact: My screen is always in **night mode**—daylight coding just isn’t my thing 😎
