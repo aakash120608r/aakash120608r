@@ -20,8 +20,3 @@ I’m a student passionate about coding, technology, and building creative proje
 ## 🛠️ Projects:
 - [CrickStatz](https://github.com/aakash120608r/CrickStatz-Tournament-Management-System): Python-MySQL based system for managing cricket tournaments and tracking player stats.
 - [Python Password Generator](https://github.com/aakash120608r/python-password-generator): Password generator using Python
-
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=aakash120608r&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=aakash120608r&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aakash120608r&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
