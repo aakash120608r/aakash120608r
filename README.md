@@ -20,3 +20,5 @@ I’m a student passionate about coding, technology, and building creative proje
 ## 🛠️ Projects:
 - [CrickStatz](https://github.com/aakash120608r/CrickStatz-Tournament-Management-System): Python-MySQL based system for managing cricket tournaments and tracking player stats.
 - [Python Password Generator](https://github.com/aakash120608r/python-password-generator): Password generator using Python
+
+## 🛠️ Contributions:
