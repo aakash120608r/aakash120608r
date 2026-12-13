@@ -33,7 +33,7 @@
 
 ---
 <p align="center"><img src="assets/sections/tech-stack.svg" alt="Tech Stack" width="720"></p>
-
+<p align="center">The core languages, frameworks, and tools I use to bring ideas to life.<br><br></p>
 <div align="center">
 
 | Category | Technologies |
@@ -48,8 +48,8 @@
 
 ---
 <p align="center"><img src="assets/sections/operating-systems.svg" alt="Operating Systems" width="720"></p>
+<p align="center">The daily-driver operating systems and environments powering my workflow.<br><br></p>
 <p align="center">
-  The Operations Systems that I use <br><br>
   <img src="https://www.readmecodegen.com/api/social-icon?name=ios&color=%23888888&size=36" alt="iOS" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=macos&color=%23888888&size=36" alt="macOS" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=android&size=36" alt="Android" />
@@ -61,6 +61,7 @@
 
 ---
 <p align="center"><img src="assets/sections/projects.svg" alt="Projects" width="720"></p>
+<p align="center">Featured builds where I turn concepts into working, practical applications.<br><br></p>
 
 <table width="100%">
   <tr>
@@ -81,15 +82,20 @@
 
 ---
 <p align="center"><img src="assets/sections/portfolio.svg" alt="Portfolio" width="720"></p>
+<p align="center">A curated showcase of my live work, experiments, and end-to-end builds.<br><br></p>
 
 ---
 <p align="center"><img src="assets/sections/contributions.svg" alt="Contributions" width="720"></p>
+<p align="center">Ways I actively give back, collaborate, and ship code across repositories.<br><br></p>
 
 ---
 <p align="center"><img src="assets/sections/open-source.svg" alt="Open Source" width="720"></p>
+<p align="center">Community-driven projects and public repositories I help build and maintain.<br><br></p>
 
 ---
 <p align="center"><img src="assets/sections/github-stats.svg" alt="GitHub Stats &amp; Milestones" width="720"></p>
+<p align="center">A real-time snapshot of my coding consistency, commits, and problem-solving progress.<br><br></p>
+
 <h3 align="center">Github Stats</h3>
 <p align="center"><img src="https://github-readme-stats.shion.dev/api?username=aakash120608r&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="Github Stats"></p>
 <p align="center"><img src="https://streak-stats.demolab.com/?user=aakash120608r&theme=dark&hide_border=true&layout=compact" alt="Streak Stats"></p>
@@ -100,17 +106,15 @@
 
 ---
 <p align="center"><img src="assets/sections/certifications.svg" alt="Certifications &amp; Achievements" width="720"></p>
+<p align="center">Verified milestones, credentials, and key highlights from my learning journey.<br><br></p>
 
 ---
 <p align="center"><img src="assets/sections/resume.svg" alt="Resume" width="720"></p>
+<p align="center">An overview of my education, technical background, and hands-on experience.<br><br></p>
 
 ---
-<p align="center"><img src="assets/sections/socials.svg" alt="Socials" width="720"></p>
-
----
-<p align="center">
-  <img src="./assets/sections/connect-with-me.svg" alt="Connect With Me" width="720" />
-</p>
+<p align="center"><img src="./assets/sections/connect-with-me.svg" alt="Connect With Me" width="720" /></p>
+<p align="center">Reach out for collaborations, project discussions, or just to say hello.<br><br></p>
 
 <div align="center">
 
