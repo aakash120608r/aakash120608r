@@ -8,28 +8,26 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 </div>
 
-
 ---
 <p align="center"><img src="assets/sections/about-me.svg" alt="About Me" width="720"></p>
 
-<div align="center">
+<a href="https://github.com/aakash120608r">
+  <img align="left" src="assets/my-avatar.png" width="180" alt="Akash Ravi GitHub avatar" />
+</a>
 
-<table width="100%">
-  <tr>
-    <td width="64%" valign="middle" align="left">
-      <h1 align='center'>Akash Ravi</h1>
-      <p align="center">I am a Computer Science student driven by first-principles thinking and hands-on problem solving. I spend my time turning experimental ideas into clean software, exploring system architecture, and sharpening my algorithmic thinking.</p>
-      <p><strong>● Building and sharing work in public</strong></p>
-    </td>
-    <td width="36%" valign="middle" align="center">
-      <a href="https://github.com/aakash120608r">
-        <img src="https://avatars.githubusercontent.com/u/149289084?u=d57fd8fc43e2c4c3cb3a38501f4e65a91122de14&amp;v=4" width="180" alt="Akash Ravi GitHub avatar" />
-      </a>
-    </td>
-  </tr>
-</table>
+<pre><code>$ whoami
+Akash — 18 | B.E. CSE Undergrad @ KCT, Coimbatore
 
-</div>
+$ cat learning.txt
+→ Languages: C, Python, Java &amp; JavaScript
+→ Web &amp; Backend: HTML5, CSS, Node.js &amp; MySQL
+
+$ cat tools.txt
+→ OS: macOS (Apple Silicon), Arch Linux &amp; Fedora
+→ Dev Setup: VS Code, Git, &amp; Docker/VMs
+→ Platforms: GitHub, LeetCode, Kaggle, Hugging Face, Vercel &amp; Postman</code></pre>
+
+<br clear="left"/>
 
 ---
 <p align="center"><img src="assets/sections/tech-stack.svg" alt="Tech Stack" width="720"></p>
@@ -38,7 +36,7 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | ![C](https://www.readmecodegen.com/api/social-icon?name=c&size=36) ![Python](https://www.readmecodegen.com/api/social-icon?name=python&size=36) ![Java](https://www.readmecodegen.com/api/social-icon?name=java&size=36) ![JavaScript](https://www.readmecodegen.com/api/social-icon?name=javascript&size=36) |
+| **Languages** | ![C](https://www.readmecodegen.com/api/social-icon?name=c&size=36) ![Python](https://www.readmecodegen.com/api/social-icon?name=python&size=36) ![Java](https://www.readmecodegen.com/api/social-icon?name=java&size=36) |
 | **Frontend** | ![HTML5](https://www.readmecodegen.com/api/social-icon?name=html5&size=36) ![CSS](https://www.readmecodegen.com/api/social-icon?name=css&size=36) |
 | **Backend** | ![Node.js](https://www.readmecodegen.com/api/social-icon?name=nodejs&size=36) |
 | **Databases** | ![MySQL](https://www.readmecodegen.com/api/social-icon?name=mysql&size=36) |
