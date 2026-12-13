@@ -38,7 +38,7 @@
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | ![C](https://www.readmecodegen.com/api/social-icon?name=c&size=36) ![Python](https://www.readmecodegen.com/api/social-icon?name=python&size=36) ![Java](https://www.readmecodegen.com/api/social-icon?name=java&size=36) |
+| **Languages** | ![C](https://www.readmecodegen.com/api/social-icon?name=c&size=36) ![Python](https://www.readmecodegen.com/api/social-icon?name=python&size=36) ![Java](https://www.readmecodegen.com/api/social-icon?name=java&size=36) ![JavaScript](https://www.readmecodegen.com/api/social-icon?name=javascript&size=36) |
 | **Frontend** | ![HTML5](https://www.readmecodegen.com/api/social-icon?name=html5&size=36) ![CSS](https://www.readmecodegen.com/api/social-icon?name=css&size=36) |
 | **Backend** | ![Node.js](https://www.readmecodegen.com/api/social-icon?name=nodejs&size=36) |
 | **Databases** | ![MySQL](https://www.readmecodegen.com/api/social-icon?name=mysql&size=36) |
