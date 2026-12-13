@@ -18,7 +18,6 @@
   <tr>
     <td width="64%" valign="middle" align="left">
       <h1>Akash Ravi</h1>
-      <h3>Developer in Progress | Driven by Curiosity and Code</h3>
       <p>I am a student passionate about coding and technology, dedicated to learning new concepts and turning experimental ideas into practical, creative projects. I continuously explore software architecture, modern frameworks, and industry best practices, with a strong focus on writing clean, maintainable code through consistent iteration.</p>
       <p><strong>● Building and sharing work in public</strong></p>
     </td>
