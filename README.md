@@ -10,15 +10,15 @@
 
 
 ---
-<p align="center"><img src="./assets/sections/about-me.svg" alt="About Me" width="720"></p>
+<p align="center"><img src="assets/sections/about-me.svg" alt="About Me" width="720"></p>
 
 <div align="center">
 
 <table width="100%">
   <tr>
     <td width="64%" valign="middle" align="left">
-      <h1>Akash Ravi</h1>
-      <p>I am a student passionate about coding and technology, dedicated to learning new concepts and turning experimental ideas into practical, creative projects. I continuously explore software architecture, modern frameworks, and industry best practices, with a strong focus on writing clean, maintainable code through consistent iteration.</p>
+      <h1 align='center'>Akash Ravi</h1>
+      <p align="center">I am a Computer Science student driven by first-principles thinking and hands-on problem solving. I spend my time turning experimental ideas into clean software, exploring system architecture, and sharpening my algorithmic thinking.</p>
       <p><strong>● Building and sharing work in public</strong></p>
     </td>
     <td width="36%" valign="middle" align="center">
@@ -50,14 +50,20 @@
 <p align="center"><img src="assets/sections/operating-systems.svg" alt="Operating Systems" width="720"></p>
 <p align="center">The daily-driver operating systems and environments powering my workflow.<br><br></p>
 <p align="center">
-  <img src="https://www.readmecodegen.com/api/social-icon?name=ios&color=%23888888&size=36" alt="iOS" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=macos&color=%23888888&size=36" alt="macOS" />
-  <img src="https://www.readmecodegen.com/api/social-icon?name=android&size=36" alt="Android" />
-  <img src="https://www.readmecodegen.com/api/social-icon?name=windows&size=36" alt="Windows" />
-  <img src="https://www.readmecodegen.com/api/social-icon?name=ubuntu&size=36" alt="Ubuntu" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=archlinux&size=36" alt="Arch Linux" />
   <img src="https://www.readmecodegen.com/api/social-icon?name=fedora&size=36" alt="Fedora" />
 </p>
+<div align="center">
+  <details>
+    <summary>Other environments & mobile platforms</summary>
+    <br>
+    <img src="https://www.readmecodegen.com/api/social-icon?name=ubuntu&size=36" alt="Ubuntu" />
+    <img src="https://www.readmecodegen.com/api/social-icon?name=windows&size=36" alt="Windows" />
+    <img src="https://www.readmecodegen.com/api/social-icon?name=ios&color=%23888888&size=36" alt="iOS" />
+    <img src="https://www.readmecodegen.com/api/social-icon?name=android&size=36" alt="Android" />
+  </details>
+</div>
 
 ---
 <p align="center"><img src="assets/sections/projects.svg" alt="Projects" width="720"></p>
@@ -80,6 +86,7 @@
   </tr>
 </table>
 
+<!--
 ---
 <p align="center"><img src="assets/sections/portfolio.svg" alt="Portfolio" width="720"></p>
 <p align="center">A curated showcase of my live work, experiments, and end-to-end builds.<br><br></p>
@@ -91,6 +98,7 @@
 ---
 <p align="center"><img src="assets/sections/open-source.svg" alt="Open Source" width="720"></p>
 <p align="center">Community-driven projects and public repositories I help build and maintain.<br><br></p>
+-->
 
 ---
 <p align="center"><img src="assets/sections/github-stats.svg" alt="GitHub Stats &amp; Milestones" width="720"></p>
@@ -104,6 +112,7 @@
 <h3 align="center">LeetCode Stats</h3>
 <p align="center"><img src="https://www.readmecodegen.com/api/leetcode-stats?username=aakash120608r&theme=github_dark" alt="LeetCode Stats"></p>
 
+<!--
 ---
 <p align="center"><img src="assets/sections/certifications.svg" alt="Certifications &amp; Achievements" width="720"></p>
 <p align="center">Verified milestones, credentials, and key highlights from my learning journey.<br><br></p>
@@ -111,17 +120,18 @@
 ---
 <p align="center"><img src="assets/sections/resume.svg" alt="Resume" width="720"></p>
 <p align="center">An overview of my education, technical background, and hands-on experience.<br><br></p>
+-->
 
 ---
-<p align="center"><img src="./assets/sections/connect-with-me.svg" alt="Connect With Me" width="720" /></p>
+<p align="center"><img src="assets/sections/connect-with-me.svg" alt="Connect With Me" width="720" /></p>
 <p align="center">Reach out for collaborations, project discussions, or just to say hello.<br><br></p>
 
 <div align="center">
 
 | Category | Platforms |
 | :--- | :--- |
-| **Work & Contact** | [![LinkedIn](https://www.readmecodegen.com/api/social-icon?name=linkedin&size=36)](https://linkedin.com/in/aakashr12) [![Email](https://www.readmecodegen.com/api/social-icon?name=gmail&size=36)](mailto:aakash120608r@gmail.com) [![GitHub](https://www.readmecodegen.com/api/social-icon?name=github&color=%23888888&size=36)](https://github.com/aakash120608r/aakash120608r/) |
-| **Code & Data** | [![LeetCode](https://www.readmecodegen.com/api/social-icon?name=leetcode&size=36)](https://leetcode.com/u/aakash120608r/) [![Stack Overflow](https://www.readmecodegen.com/api/social-icon?name=stackoverflow&size=36)](https://stackoverflow.com/users/31417985/akash-r) [![Figma](https://www.readmecodegen.com/api/social-icon?name=figma&size=36)](https://www.figma.com/) [![Kaggle](https://www.readmecodegen.com/api/social-icon?name=kaggle&size=36)](https://www.kaggle.com/aakash120608r) [![Hugging Face](https://www.readmecodegen.com/api/social-icon?name=huggingface&size=36)](https://huggingface.co/aakash120608r) [![Vercel](https://www.readmecodegen.com/api/social-icon?name=vercel&color=%23888888&size=36)](https://vercel.com/aakash120608r) [![Netlify](https://www.readmecodegen.com/api/social-icon?name=netlify&size=36)](https://www.netlify.com/) [![Postman](https://www.readmecodegen.com/api/social-icon?name=postman&size=36)](https://www.postman.com/) |
+| **Work & Contact** | [![LinkedIn](https://www.readmecodegen.com/api/social-icon?name=linkedin&size=36)](https://linkedin.com/in/aakashr12) [![Email](https://www.readmecodegen.com/api/social-icon?name=gmail&size=36)](mailto:aakash120608r@gmail.com) [![GitHub](https://www.readmecodegen.com/api/social-icon?name=github&color=%23888888&size=36)](https://github.com/aakash120608r/) |
+| **Code & Data** | [![LeetCode](https://www.readmecodegen.com/api/social-icon?name=leetcode&size=36)](https://leetcode.com/u/aakash120608r/) [![Stack Overflow](https://www.readmecodegen.com/api/social-icon?name=stackoverflow&size=36)](https://stackoverflow.com/users/31417985/akash-r) [![Figma](https://www.readmecodegen.com/api/social-icon?name=figma&size=36)](https://figma.com/@aakash120608r) [![Kaggle](https://www.readmecodegen.com/api/social-icon?name=kaggle&size=36)](https://www.kaggle.com/aakash120608r) [![Hugging Face](https://www.readmecodegen.com/api/social-icon?name=huggingface&size=36)](https://huggingface.co/aakash120608r) [![Vercel](https://www.readmecodegen.com/api/social-icon?name=vercel&color=%23888888&size=36)](https://vercel.com/aakash120608r) [![Netlify](https://www.readmecodegen.com/api/social-icon?name=netlify&size=36)](https://www.netlify.com/) [![Postman](https://www.readmecodegen.com/api/social-icon?name=postman&size=36)](https://www.postman.com/) |
 | **Writing** | [![Dev.to](https://www.readmecodegen.com/api/social-icon?name=devdotto&color=%23888888&size=36)](https://dev.to/aakash120608r) [![Medium](https://www.readmecodegen.com/api/social-icon?name=medium&&color=%23888888&size=36)](https://medium.com/@aakash120608r) |
 | **Socials & Chat** | [![X](https://www.readmecodegen.com/api/social-icon?name=x&color=%23888888&size=36)](https://x.com/aakashr_12) [![Bluesky](https://www.readmecodegen.com/api/social-icon?name=bluesky&size=36)](https://bsky.app/profile/aakash120608r.bsky.social) [![Discord](https://www.readmecodegen.com/api/social-icon?name=discord&size=36)](https://discord.com/users/1181786869361561648) [![Telegram](https://www.readmecodegen.com/api/social-icon?name=telegram&size=36)](https://t.me/aakashr_12) [![Reddit](https://www.readmecodegen.com/api/social-icon?name=reddit&size=36)](https://reddit.com/user/aakash120608r) [![Instagram](https://www.readmecodegen.com/api/social-icon?name=instagram&size=36)](https://instagram.com/aakashr_12) [![Facebook](https://www.readmecodegen.com/api/social-icon?name=facebook&size=36)](https://www.facebook.com/aakash120608r) |
 | **Art & Music** | [![DeviantArt](https://www.readmecodegen.com/api/social-icon?name=deviantart&size=36)](https://www.deviantart.com/itsaakashhere) [![Apple Music](https://www.readmecodegen.com/api/social-icon?name=applemusic&size=36)](https://music.apple.com/profile/aakashr_12) [![Spotify](https://www.readmecodegen.com/api/social-icon?name=spotify&size=36)](https://open.spotify.com/user/31ng6kex5rssw7lauhk7uanggl3i?si=JBe88cz6SJCyFUxHj6TjsQ&utm_source=whatsapp) |
