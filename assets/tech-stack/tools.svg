@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="56" viewBox="0 0 560 56" role="img" aria-label="Tools &amp; Version Control">
+  <title>Tools &amp; Version Control</title>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="114.4" y1="0" x2="445.6" y2="0">
+      <stop offset="0" stop-color="#EA580C"/><stop offset=".5" stop-color="#DB2777"/><stop offset="1" stop-color="#9333EA"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-40 0;40 0;-40 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace" font-size="24" font-weight="700" fill="url(#g)">
+    <text x="121.6" y="29.8" text-anchor="middle">T<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0000;0.0114;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="136.0" y="29.8" text-anchor="middle">o<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0087;0.0201;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="150.4" y="29.8" text-anchor="middle">o<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0174;0.0288;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="164.8" y="29.8" text-anchor="middle">l<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0261;0.0375;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="179.2" y="29.8" text-anchor="middle">s<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0348;0.0462;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="208.0" y="29.8" text-anchor="middle">&amp;<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0522;0.0636;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="236.8" y="29.8" text-anchor="middle">V<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0696;0.0810;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="251.2" y="29.8" text-anchor="middle">e<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0783;0.0897;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="265.6" y="29.8" text-anchor="middle">r<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0870;0.0984;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="280.0" y="29.8" text-anchor="middle">s<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0957;0.1071;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="294.4" y="29.8" text-anchor="middle">i<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1043;0.1158;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="308.8" y="29.8" text-anchor="middle">o<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1130;0.1245;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="323.2" y="29.8" text-anchor="middle">n<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1217;0.1332;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="352.0" y="29.8" text-anchor="middle">C<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1391;0.1506;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="366.4" y="29.8" text-anchor="middle">o<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1478;0.1593;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="380.8" y="29.8" text-anchor="middle">n<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1565;0.1680;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="395.2" y="29.8" text-anchor="middle">t<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1652;0.1766;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="409.6" y="29.8" text-anchor="middle">r<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1739;0.1853;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="424.0" y="29.8" text-anchor="middle">o<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1826;0.1940;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="438.4" y="29.8" text-anchor="middle">l<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1913;0.2027;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/>
+    <rect x="447.6" y="10.6" width="3" height="24" rx="1.5" fill="#DB2777">
+      <animate attributeName="x" values="114.4;114.4;447.6;447.6;114.4;114.4" keyTimes="0;0.0001;0.2000;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="114.4" y="49" width="331.2" height="2" rx="1" fill="url(#g)" opacity=".85">
+    <animate attributeName="x" values="280.0;280.0;114.4;114.4;280.0;280.0" keyTimes="0;0.2000;0.3143;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="0;0;331.2;331.2;0;0" keyTimes="0;0.2000;0.3143;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/>
+  </rect>
+</svg>

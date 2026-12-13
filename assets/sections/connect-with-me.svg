@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="68" viewBox="0 0 720 68" role="img" aria-label="Connect With Me">
+  <title>Connect With Me</title>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="225.0" y1="0" x2="495.0" y2="0">
+      <stop offset="0" stop-color="#0891B2"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#059669"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-40 0;40 0;-40 0" dur="7s" repeatCount="indefinite"/>
+    </linearGradient>
+  </defs>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono',monospace" font-size="30" font-weight="700" fill="url(#g)">
+    <text x="234.0" y="37.0" text-anchor="middle">C<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0000;0.0114;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="252.0" y="37.0" text-anchor="middle">o<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0133;0.0248;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="270.0" y="37.0" text-anchor="middle">n<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0267;0.0381;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="288.0" y="37.0" text-anchor="middle">n<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0400;0.0514;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="306.0" y="37.0" text-anchor="middle">e<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0533;0.0648;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="324.0" y="37.0" text-anchor="middle">c<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0667;0.0781;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="342.0" y="37.0" text-anchor="middle">t<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.0800;0.0914;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="378.0" y="37.0" text-anchor="middle">W<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1067;0.1181;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="396.0" y="37.0" text-anchor="middle">i<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1200;0.1314;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="414.0" y="37.0" text-anchor="middle">t<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1333;0.1448;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="432.0" y="37.0" text-anchor="middle">h<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1467;0.1581;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="468.0" y="37.0" text-anchor="middle">M<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1733;0.1848;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+    <text x="486.0" y="37.0" text-anchor="middle">e<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.1867;0.1981;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/></text>
+  </g>
+  <g>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/>
+    <rect x="497.0" y="13.0" width="3" height="30" rx="1.5" fill="#7C3AED">
+      <animate attributeName="x" values="225.0;225.0;497.0;497.0;225.0;225.0" keyTimes="0;0.0001;0.2000;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0" calcMode="discrete" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="225.0" y="61" width="270.0" height="2" rx="1" fill="url(#g)" opacity=".85">
+    <animate attributeName="x" values="360.0;360.0;225.0;225.0;360.0;360.0" keyTimes="0;0.2000;0.3143;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="0;0;270.0;270.0;0;0" keyTimes="0;0.2000;0.3143;0.8857;0.9571;1" dur="7.0s" repeatCount="indefinite"/>
+  </rect>
+</svg>
