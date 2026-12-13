@@ -1,4 +1,4 @@
-<h1 align="center">Hey I'm Akash Ravi <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="25px" width="25px"></h1>
+<h1 align="center">Hey! I'm Akash Ravi <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="25px" width="25px"></h1>
 
 
 <p align="center">
