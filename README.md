@@ -91,7 +91,10 @@
 ---
 <p align="center"><img src="assets/sections/github-stats.svg" alt="GitHub Stats &amp; Milestones" width="720"></p>
 <h3 align="center">Github Stats</h3>
-<p align="center"><img src="https://github-readme-stats.vercel.app/api?username=aakash120608r&theme=github_dark&show_icons=true" alt="Github Stats"></p>
+<p align="center"><img src="https://github-readme-stats.shion.dev/api?username=aakash120608r&theme=dark&hide_border=true&include_all_commits=true&count_private=true" alt="Github Stats"></p>
+<p align="center"><img src="https://streak-stats.demolab.com/?user=aakash120608r&theme=dark&hide_border=true&layout=compact" alt="Streak Stats"></p>
+<p align="center"><img src="https://github-readme-stats.shion.dev/api/top-langs/?username=aakash120608r&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Github Stats"></p>
+
 <h3 align="center">LeetCode Stats</h3>
 <p align="center"><img src="https://www.readmecodegen.com/api/leetcode-stats?username=aakash120608r&theme=github_dark" alt="LeetCode Stats"></p>
 
