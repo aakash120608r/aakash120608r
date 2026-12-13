@@ -86,11 +86,15 @@
   </tr>
 </table>
 
-<!--
+
 ---
 <p align="center"><img src="assets/sections/portfolio.svg" alt="Portfolio" width="720"></p>
 <p align="center">A curated showcase of my live work, experiments, and end-to-end builds.<br><br></p>
+<p align="center">
+  <a href="https://aakash120608r-portfolio.vercel.app/"><img src="assets/portfolio.svg" alt="Portfolio"></a>
+</p>
 
+<!--
 ---
 <p align="center"><img src="assets/sections/contributions.svg" alt="Contributions" width="720"></p>
 <p align="center">Ways I actively give back, collaborate, and ship code across repositories.<br><br></p>
@@ -112,15 +116,12 @@
 <h3 align="center">LeetCode Stats</h3>
 <p align="center"><img src="https://www.readmecodegen.com/api/leetcode-stats?username=aakash120608r&theme=github_dark" alt="LeetCode Stats"></p>
 
-<!--
----
-<p align="center"><img src="assets/sections/certifications.svg" alt="Certifications &amp; Achievements" width="720"></p>
-<p align="center">Verified milestones, credentials, and key highlights from my learning journey.<br><br></p>
-
 ---
 <p align="center"><img src="assets/sections/resume.svg" alt="Resume" width="720"></p>
 <p align="center">An overview of my education, technical background, and hands-on experience.<br><br></p>
--->
+<p align="center">
+<a href="https://cdn.jsdelivr.net/gh/aakash120608r/aakash120608r@main/assets/resume.pdf"><img src="assets/resume.svg" alt="Resume"></a>
+</p>
 
 ---
 <p align="center"><img src="assets/sections/connect-with-me.svg" alt="Connect With Me" width="720" /></p>
