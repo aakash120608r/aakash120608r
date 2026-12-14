@@ -16,11 +16,17 @@
 </a>
 
 <pre><code>$ whoami
-Akash — 18 | B.E. CSE Undergrad @ KCT, Coimbatore
+Akash — 18 | Computer Science Student &amp; Developer (KCT, Coimbatore)
+
+$ cat profile.yml
+→ interests: Web &amp; Backend Development, AI/ML, UI/UX Design, Software.
+→ goal: Build something that reaches millions of users.
+→ current_projects:
+→ fun_fact: 🧑‍💻 Professional bug creator, amateur bug fixer.
 
 $ cat learning.txt
 → Languages: C, Python, Java &amp; JavaScript
-→ Web &amp; Backend: HTML5, CSS, Node.js &amp; MySQL
+→ Web &amp; Backend: HTML5, CSS, Node.js
 
 $ cat tools.txt
 → OS: macOS (Apple Silicon), Arch Linux &amp; Fedora
